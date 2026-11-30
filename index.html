@@ -25,6 +25,78 @@
   </head>
 
   <body>
+    <section class="hero" aria-label="Intro">
+      <div class="hero-stage">
+        <h2 class="hero-title">
+          <span class="hero-line hero-name">Riccardo Kristen Simi</span>
+          <span class="hero-line hero-topic">Articulated Soft Robotics</span>
+        </h2>
+        <svg class="hero-robot" viewBox="0 0 300 520" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="ae-panel" x1="0" x2="1">
+              <stop offset="0" stop-color="#4b8cc6"/>
+              <stop offset="1" stop-color="#2a5f93"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="170" cy="514" rx="78" ry="6" fill="rgba(0,0,0,0.12)"/>
+          <g id="ae-body" stroke="#0d1d2e" stroke-width="3" stroke-linejoin="round">
+            <!-- far arm (behind the torso) -->
+            <g transform="translate(14 -4)" opacity="0.85">
+              <g class="arm-upper" transform="translate(175 190) rotate(8)">
+                <rect x="-13" y="0" width="26" height="82" rx="12" fill="#1f4a74"/>
+                <g class="arm-fore" transform="translate(0 80) rotate(55)">
+                  <rect x="-12" y="0" width="24" height="70" rx="11" fill="#163552"/>
+                  <rect x="-13" y="64" width="26" height="30" rx="10" fill="#14263a"/>
+                </g>
+                <circle cx="0" cy="80" r="12" fill="#7d93a8"/>
+              </g>
+            </g>
+            <!-- skirt / lower torso -->
+            <path d="M128 300 L212 300 L242 432 Q170 446 98 432 Z" fill="url(#ae-panel)"/>
+            <path d="M140 318 L156 318 L146 420 L122 420 Z" fill="#6fa6d8" stroke="none" opacity="0.55"/>
+            <rect x="124" y="286" width="92" height="20" rx="6" fill="#16324d"/>
+            <!-- chest -->
+            <path d="M134 172 Q170 160 212 172 L218 250 Q214 284 206 288 L134 288 Q124 250 134 172 Z" fill="#1d4268"/>
+            <path d="M142 186 Q170 178 202 186 L204 236 Q170 246 140 236 Z" fill="url(#ae-panel)"/>
+            <!-- neck and head -->
+            <rect x="160" y="138" width="22" height="34" rx="6" fill="#16324d"/>
+            <rect x="124" y="82" width="84" height="64" rx="24" fill="#16324d"/>
+            <circle cx="194" cy="114" r="16" fill="#2f6aa1"/>
+            <rect x="108" y="98" width="66" height="30" rx="14" fill="#dfe7ee"/>
+            <g stroke="none">
+              <circle class="eye" cx="126" cy="113" r="6.5" fill="#5fe1ff"/>
+              <circle class="eye" cx="152" cy="113" r="6.5" fill="#5fe1ff"/>
+            </g>
+            <!-- near arm (in front of the torso) -->
+            <circle cx="175" cy="190" r="21" fill="#9fb3c5"/>
+            <g class="arm-upper" transform="translate(175 190) rotate(8)">
+              <rect x="-13" y="0" width="26" height="82" rx="12" fill="url(#ae-panel)"/>
+              <g class="arm-fore" transform="translate(0 80) rotate(55)">
+                <rect x="-12" y="0" width="24" height="70" rx="11" fill="#2f6aa1"/>
+                <rect x="-13" y="64" width="26" height="30" rx="10" fill="#1b2f44"/>
+                <circle class="hand-tip" cx="0" cy="94" r="1" fill="none" stroke="none"/>
+              </g>
+              <circle cx="0" cy="80" r="12" fill="#9fb3c5"/>
+            </g>
+          </g>
+          <!-- wheel (rotates with the distance travelled) -->
+          <g id="ae-wheel" stroke="#0d1d2e" stroke-width="3">
+            <circle cx="170" cy="450" r="62" fill="#142b42"/>
+            <circle cx="170" cy="450" r="44" fill="#2f6aa1"/>
+            <g fill="#16324d" stroke="none">
+              <circle cx="170" cy="420" r="7"/>
+              <circle cx="198.5" cy="440.7" r="7"/>
+              <circle cx="187.6" cy="474.3" r="7"/>
+              <circle cx="152.4" cy="474.3" r="7"/>
+              <circle cx="141.5" cy="440.7" r="7"/>
+            </g>
+            <circle cx="170" cy="450" r="13" fill="#cfd9e2"/>
+          </g>
+        </svg>
+        <div class="hero-hint">scroll &darr;</div>
+      </div>
+    </section>
+
     <main class="page">
       <header class="bio">
         <div class="bio-text">
@@ -317,5 +389,6 @@
         }, {passive: true});
       });
     </script>
+    <script src="hero.js"></script>
   </body>
 </html>

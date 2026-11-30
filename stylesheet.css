@@ -428,3 +428,107 @@ h2 {
     padding: 0 16px;
   }
 }
+
+/* ==========================================================================
+   Homepage intro: Alter-Ego pushes the title away (driven by hero.js)
+   ========================================================================== */
+.hero {
+  position: relative;
+  height: 260vh;
+}
+
+.hero.hero-static {
+  height: 100vh;
+}
+
+.hero-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4vw 12vh;
+}
+
+.hero-stage::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: var(--floor, 88%);
+  border-top: 2px solid var(--border);
+}
+
+.hero-title {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: 92vw;
+  font-weight: 700;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+  transform-origin: 0 100%;
+  will-change: transform;
+}
+
+.hero-line {
+  display: block;
+}
+
+.hero-name {
+  font-size: clamp(40px, 8.5vw, 128px);
+}
+
+.hero-topic {
+  margin-top: 0.35em;
+  font-size: clamp(22px, 4.4vw, 66px);
+  color: var(--accent);
+}
+
+.hero-word {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.hero-letter {
+  display: inline-block;
+  will-change: transform;
+}
+
+.hero-robot {
+  position: absolute;
+  left: 0;
+  z-index: 2;
+  overflow: visible;
+  will-change: transform;
+}
+
+.hero-robot .eye {
+  animation: ae-blink 4.5s infinite;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+@keyframes ae-blink {
+  0%, 94%, 100% { transform: scaleY(1); }
+  97% { transform: scaleY(0.1); }
+}
+
+.hero-hint {
+  position: absolute;
+  bottom: 3vh;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-robot .eye { animation: none; }
+}
