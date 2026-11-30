@@ -63,7 +63,7 @@
     });
     L = { vw: vw, s: s, textRight: textRight,
           startX: vw + 5,
-          endX: -40 * s };
+          endX: -300 * s - 30 };
   }
 
   function progress() {

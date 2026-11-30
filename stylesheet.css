@@ -528,7 +528,7 @@ h2 {
   left: 0;
   right: 0;
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   color: var(--text-muted);
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -560,12 +560,12 @@ html {
   background: rgba(255, 255, 255, 0.88);
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
 }
 
 .top-nav a {
-  padding: 6px 14px;
+  padding: 8px 18px;
   border-radius: 999px;
   color: var(--text);
 }
@@ -578,4 +578,67 @@ html {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+/* Larger homepage on wide screens */
+@media (min-width: 900px) {
+  body {
+    font-size: 17px;
+  }
+
+  .page {
+    max-width: 1180px;
+    padding: 16px 24px;
+  }
+
+  .name {
+    font-size: 44px;
+  }
+
+  h2 {
+    font-size: 28px;
+  }
+
+  .section-header {
+    padding: 24px 16px 12px;
+  }
+
+  .paper,
+  .misc-row {
+    grid-template-columns: 264px minmax(0, 1fr);
+  }
+
+  .paper-media,
+  .misc-badge {
+    padding: 16px 12px;
+  }
+
+  .one,
+  .two {
+    width: 240px;
+    height: 240px;
+  }
+
+  .paper-info,
+  .misc-links {
+    padding: 12px 16px;
+  }
+
+  .paper-authors,
+  .paper-venue,
+  .paper-links {
+    margin-top: 4px;
+  }
+
+  .misc-links > div {
+    margin: 4px 0;
+  }
+
+  .colored-box {
+    padding: 24px;
+  }
+
+  .site-footer {
+    font-size: 15px;
+  }
 }
