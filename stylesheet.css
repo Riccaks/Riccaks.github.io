@@ -441,6 +441,10 @@ h2 {
   height: 100vh;
 }
 
+[data-intro="off"] .hero {
+  display: none;
+}
+
 .hero-stage {
   position: sticky;
   top: 0;

@@ -1,7 +1,7 @@
 // Scroll-driven intro: Alter-Ego rolls in and pushes the title off screen.
 (function () {
   var track = document.querySelector('.hero');
-  if (!track) return;
+  if (!track || document.documentElement.getAttribute('data-intro') === 'off') return;
   var stage = track.querySelector('.hero-stage');
   var title = track.querySelector('.hero-title');
   var robot = track.querySelector('.hero-robot');
@@ -62,7 +62,7 @@
       textRight = Math.max(textRight, title.offsetLeft + w.offsetLeft + w.offsetWidth);
     });
     L = { vw: vw, s: s, textRight: textRight,
-          startX: Math.max(vw - 300 * s * 0.4, textRight + 10),
+          startX: vw + 5,
           endX: -40 * s };
   }
 
@@ -75,7 +75,7 @@
 
   function render() {
     var p = progress();
-    var x = lerp(L.startX, L.endX, clamp((p - 0.03) / 0.92));
+    var x = lerp(L.startX, L.endX, clamp(p / 0.95));
     var arms = smooth((p - 0.01) / 0.14);
     var a = lerp(8, 90, arms), b = lerp(55, 4, arms);
     var lean = -3 * arms - 7 * smooth(push / 120);
